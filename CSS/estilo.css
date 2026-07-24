@@ -1,0 +1,111 @@
+@import url('https://fonts.googleapis.com/css2?family=STIX+Two+Text:ital,wght@0,400..700;1,400..700&family=Shadows+Into+Light&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+}
+#inicio{
+    background-color: rgb(255, 255, 255);
+}
+nav{
+    text-align: center;
+    margin: 5px 0
+    
+}
+a{
+    margin: 0 15px;
+    text-decoration: none;
+}
+header{
+    width: 1000px;
+    margin: auto;
+    padding: 10px;
+}
+body{
+    background-color: rgb(193, 255, 255);
+}
+h1{
+    background-color: rgb(70, 163, 163);
+    font-family: Shadows into light, Arial;
+    font-size: 50px;
+}
+main{
+    background-color: white;
+    display: flex;
+    gap: 20px;
+    width: 1000px;
+    margin:0 auto;
+    align-items: stretch;
+    /* padding: 20px; */
+
+}
+
+aside{
+    background-color: rgb(202, 247, 246);
+    width: 30%;
+    padding: 15px;
+}
+div{
+    width: 70%;
+    padding: 10px;
+}
+img{
+    width: 150px;
+    display: block;
+    margin:0 auto 15px;
+}
+h1,h2{
+    text-align: center;
+}
+h3{
+    color:  rgb(27, 121, 121);
+}
+.Titulo{
+    background-color: rgb(27, 121, 121);
+    color: white;
+    text-align: center;
+    padding: 8px;
+    margin: 15px 0;
+}
+section{
+    margin-bottom: 25px;
+}
+section h3{
+    border-bottom: 2px rgb(27, 121, 121);
+    margin-bottom: 10px;
+    padding-bottom: 8px;
+}
+iframe{
+    width: 250px;
+    height: 150px;
+}
+table{
+    width: 100%;
+    border-collapse: collapse;
+}
+th, td{
+    border:1px solid rgb(27, 121, 121);
+    padding:10px;
+    vertical-align:top;
+}
+td ul{
+    margin: 0;
+    padding-left: 10px;
+    list-style-position: inside;
+}
+.año{
+   display: flex;
+   align-items: flex-start;
+   margin-bottom: 10px;
+}
+.fecha{
+    width: 120px;
+    font-weight: bold;
+    flex-shrink: 0;
+}
+#experencia ul{
+    margin-bottom: 10px;
+    padding: 5px;
+}
+thead{
+    background-color: rgb(27, 121, 121);
+}
